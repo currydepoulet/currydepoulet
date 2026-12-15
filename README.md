@@ -4,11 +4,11 @@ Je suis **Léon**, étudiant en Master 1 Infrastructures (Cloud & DevOps) à **S
 
 Je construis des infrastructures automatisées et reproductibles : clusters Kubernetes, Infrastructure as Code, pipelines CI/CD et réseaux sécurisés.
 
-🎯 **Je cherche une alternance DevOps / Cloud** à Paris et en Île-de-France, disponible immédiatement (rythme 3 semaines en entreprise, 1 semaine à l'école).
+**Je cherche une alternance DevOps / Cloud** à Paris et en Île-de-France, disponible immédiatement (rythme 3 semaines en entreprise, 1 semaine à l'école).
 
 ---
 
-## 🚀 Projets
+## Projets
 
 | Projet | En bref |
 |---|---|
@@ -19,7 +19,7 @@ Je construis des infrastructures automatisées et reproductibles : clusters Kube
 
 ---
 
-## 🛠️ Outils
+## Outils
 
 ### ☁️ Cloud & Virtualisation
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
@@ -39,8 +39,11 @@ Je construis des infrastructures automatisées et reproductibles : clusters Kube
 ### 🔐 Réseau & Sécurité
 ![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortigate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white) ![Suricata](https://img.shields.io/badge/Suricata-EF6C00?style=for-the-badge&logoColor=white)
 
-### 💻 Langages & Systèmes
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+### 💻 Langages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HCL](https://img.shields.io/badge/HCL-844FBA?style=for-the-badge&logo=hashicorp&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🖥️ Systèmes d'exploitation
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
